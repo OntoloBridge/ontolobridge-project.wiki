@@ -1,0 +1,1 @@
+The documents, their descriptions, and links to the documents are shared at this location: https://sites.google.com/site/baocollaborativedevelopment/u01-um-stanford-cdd-ontolobridge/design-and-documentation
